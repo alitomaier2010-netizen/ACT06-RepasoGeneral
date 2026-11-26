@@ -1,3 +1,7 @@
+> **Repositorio independiente** — separado de `Actividades-2.0` el 26/11/2026.
+> GitHub: https://github.com/alitomaier2010-netizen/ACT06-RepasoGeneral
+> GitLab: https://gitlab.com/Alitopro/ACT06-RepasoGeneral
+
 # Repaso General — Taller de repaso y consolidación en C++
 
 **Actividad 6 — Taller práctico de repaso y consolidación en C++** · Laboratorio de Programación · 5.º 3.ª A-B · E.E.S.T. N.º 1 «Eduardo Ader»
